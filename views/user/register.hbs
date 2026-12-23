@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/styles/userlogin.css">
+    <title>User Register</title>
+</head>
+<body>
+
+    <h2>Create Account</h2>
+
+    <form action="/users/register" method="POST">
+        <label>Name:</label>
+        <input type="text" name="name">
+        <br><br>
+
+        <label>Email:</label>
+        <input id="email" type="email" name="email">
+        <br><br>
+
+        <label>Password:</label>
+        <input id="password" type="password" name="password">
+        <br><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p>Already have an account?
+        <a href="/users/login">Login here</a>
+    </p>
+
+
+
+<script>
+
+document.addEventListener('DOMContentLoaded',function(){
+    document.querySelector('form').addEventListener('submit',formValidate);
+});
+
+const message={{{message}}};
+if(message){
+    swal(message);
+}
+
+    function formValidate(e){
+        e.preventDefault();
+   var email=document.getElementById('email').value;
+   var password=document.getElementById('password').value;
+
+if(email==""||password==""){
+    alert("all fields required");
+    return false;
+}
+e.target.submit();
+return true;
+
+    }
+
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+}
+
+/* Navbar */
+.navbar {
+    background: #444;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    font-size: 22px;
+}
+
+.logout-btn {
+    background: #ff6900;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* Main content */
+.dashboard-container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+.dashboard-container h2 {
+    margin-bottom: 25px;
+}
+
+/* Add User button */
+.table-controls {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+}
+
+.add-user-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* User table */
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.user-table th {
+    background: #ff6900;
+    color: white;
+    text-align: left;
+    padding: 14px 12px;
+}
+
+.user-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.user-table tbody tr:nth-child(even) {
+    background: #eee;
+}
+
+/* Edit button */
+.edit-btn {
+    background: #1685df;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+/* Delete button */
+.delete-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Hover effects */
+.add-user-btn:hover {
+    background: #218838;
+}
+
+.edit-btn:hover {
+    background: #0869b5;
+}
+
+.delete-btn:hover {
+    background: #bd2130;
+}
+
+.logout-btn:hover {
+    background: #e65e00;
+}
+
+/* Mobile view */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 15px;
+    }
+
+    .dashboard-container {
+        margin: 20px auto;
+        overflow-x: auto;
+    }
+
+    .user-table {
+        min-width: 500px;
+    }
+}
+
+/* Modal background */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* Modal box */
+.modal-content {
+    background: white;
+    width: 350px;
+    margin: 10% auto;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* Close button */
+.close {
+    float: right;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Modal form */
+.modal-content label,
+.modal-content input {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.modal-content input {
+    padding: 10px;
+}
+
+.modal-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Search box */
+.table-controls {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.table-controls form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.table-controls input {
+    padding: 10px 14px;
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+}
+
+.table-controls input:focus {
+    border-color: #ff6900;
+}
+
+.table-controls form button {
+    background: #ff6900;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.table-controls form button:hover {
+    background: #e65e00;
+}

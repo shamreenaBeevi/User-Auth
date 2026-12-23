@@ -1,0 +1,100 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    height: 75px;
+    background: #263b80;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.navbar h1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Logout button */
+.logout-btn {
+    padding: 10px 22px;
+    background: white;
+    color: #263b80;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #e3e8ff;
+    transform: translateY(-2px);
+}
+
+/* Hero section */
+.hero {
+    min-height: calc(100vh - 75px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* Welcome card */
+.welcome-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 60px 30px;
+    background: white;
+    text-align: center;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    border-top: 5px solid #263b80;
+}
+
+.welcome-card h2 {
+    color: #263b80;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 0 20px;
+        height: 65px;
+    }
+
+    .navbar h1 {
+        font-size: 21px;
+    }
+
+    .logout-btn {
+        padding: 8px 14px;
+    }
+
+    .hero {
+        min-height: calc(100vh - 65px);
+        padding: 20px;
+    }
+
+    .welcome-card {
+        padding: 40px 20px;
+    }
+}
